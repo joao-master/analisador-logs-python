@@ -1,0 +1,6 @@
+severidade,regra,ip,detalhe,mitre
+alta,forca_bruta,203.0.113.10,18 falhas de login vindas deste IP,T1110 - Brute Force
+alta,sucesso_apos_falhas,203.0.113.10,login do usuário 'root' deu certo depois de 18 falhas do mesmo IP (linha 27 do log),T1078 - Valid Accounts
+media,forca_bruta,198.51.100.7,6 falhas de login vindas deste IP,T1110 - Brute Force
+media,usuario_inexistente,203.0.113.10,4 tentativas com usuário que não existe,T1110.001 - Password Guessing
+media,muitos_usuarios,203.0.113.10,"testou 9 usuários diferentes: admin, backup, ftp, oracle, postgres, root, suporte, teste, ubuntu",T1110.003 - Password Spraying

@@ -1,0 +1,33 @@
+Dec 17 08:01:10 servidor sshd[1200]: Accepted password for joao from 192.168.0.10 port 51001 ssh2
+Dec 17 08:05:22 servidor sshd[1200]: Accepted publickey for maria from 192.168.0.11 port 51002 ssh2
+Dec 17 09:12:40 servidor sshd[1200]: Failed password for joao from 192.168.0.10 port 51003 ssh2
+Dec 17 09:13:05 servidor sshd[1200]: Accepted password for joao from 192.168.0.10 port 51004 ssh2
+Dec 17 10:10:00 servidor sshd[1300]: Failed password for root from 203.0.113.10 port 52000 ssh2
+Dec 17 10:11:01 servidor sshd[1301]: Failed password for admin from 203.0.113.10 port 52001 ssh2
+Dec 17 10:12:02 servidor sshd[1302]: Failed password for ubuntu from 203.0.113.10 port 52002 ssh2
+Dec 17 10:13:03 servidor sshd[1303]: Failed password for oracle from 203.0.113.10 port 52003 ssh2
+Dec 17 10:14:04 servidor sshd[1304]: Failed password for postgres from 203.0.113.10 port 52004 ssh2
+Dec 17 10:15:05 servidor sshd[1305]: Failed password for teste from 203.0.113.10 port 52005 ssh2
+Dec 17 10:16:00 servidor sshd[1306]: Failed password for root from 203.0.113.10 port 52006 ssh2
+Dec 17 10:17:01 servidor sshd[1307]: Failed password for admin from 203.0.113.10 port 52007 ssh2
+Dec 17 10:18:02 servidor sshd[1308]: Failed password for ubuntu from 203.0.113.10 port 52008 ssh2
+Dec 17 10:19:03 servidor sshd[1309]: Failed password for oracle from 203.0.113.10 port 52009 ssh2
+Dec 17 10:20:04 servidor sshd[1310]: Failed password for postgres from 203.0.113.10 port 52010 ssh2
+Dec 17 10:21:05 servidor sshd[1311]: Failed password for teste from 203.0.113.10 port 52011 ssh2
+Dec 17 10:22:00 servidor sshd[1312]: Failed password for root from 203.0.113.10 port 52012 ssh2
+Dec 17 10:23:01 servidor sshd[1313]: Failed password for admin from 203.0.113.10 port 52013 ssh2
+Dec 17 10:24:02 servidor sshd[1314]: Failed password for ubuntu from 203.0.113.10 port 52014 ssh2
+Dec 17 10:25:03 servidor sshd[1315]: Failed password for oracle from 203.0.113.10 port 52015 ssh2
+Dec 17 10:26:04 servidor sshd[1316]: Failed password for postgres from 203.0.113.10 port 52016 ssh2
+Dec 17 10:27:05 servidor sshd[1317]: Failed password for teste from 203.0.113.10 port 52017 ssh2
+Dec 17 10:40:00 servidor sshd[1400]: Invalid user admin from 203.0.113.10 port 52100
+Dec 17 10:40:01 servidor sshd[1401]: Invalid user suporte from 203.0.113.10 port 52101
+Dec 17 10:40:02 servidor sshd[1402]: Invalid user backup from 203.0.113.10 port 52102
+Dec 17 10:40:03 servidor sshd[1403]: Invalid user ftp from 203.0.113.10 port 52103
+Dec 17 10:45:31 servidor sshd[1500]: Accepted password for root from 203.0.113.10 port 52150 ssh2
+Dec 17 11:00:15 servidor sshd[1600]: Failed password for root from 198.51.100.7 port 53000 ssh2
+Dec 17 11:01:15 servidor sshd[1601]: Failed password for root from 198.51.100.7 port 53001 ssh2
+Dec 17 11:02:15 servidor sshd[1602]: Failed password for root from 198.51.100.7 port 53002 ssh2
+Dec 17 11:03:15 servidor sshd[1603]: Failed password for root from 198.51.100.7 port 53003 ssh2
+Dec 17 11:04:15 servidor sshd[1604]: Failed password for root from 198.51.100.7 port 53004 ssh2
+Dec 17 11:05:15 servidor sshd[1605]: Failed password for root from 198.51.100.7 port 53005 ssh2

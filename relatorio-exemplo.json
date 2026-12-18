@@ -1,0 +1,60 @@
+{
+  "resumo": {
+    "total_eventos": 33,
+    "falhas": 25,
+    "sucessos": 4,
+    "usuarios_invalidos": 4,
+    "ips_diferentes": 4,
+    "ips_com_mais_falhas": [
+      [
+        "203.0.113.10",
+        18
+      ],
+      [
+        "198.51.100.7",
+        6
+      ],
+      [
+        "192.168.0.10",
+        1
+      ]
+    ]
+  },
+  "achados": [
+    {
+      "regra": "forca_bruta",
+      "severidade": "alta",
+      "ip": "203.0.113.10",
+      "detalhe": "18 falhas de login vindas deste IP",
+      "mitre": "T1110 - Brute Force"
+    },
+    {
+      "regra": "sucesso_apos_falhas",
+      "severidade": "alta",
+      "ip": "203.0.113.10",
+      "detalhe": "login do usuário 'root' deu certo depois de 18 falhas do mesmo IP (linha 27 do log)",
+      "mitre": "T1078 - Valid Accounts"
+    },
+    {
+      "regra": "forca_bruta",
+      "severidade": "media",
+      "ip": "198.51.100.7",
+      "detalhe": "6 falhas de login vindas deste IP",
+      "mitre": "T1110 - Brute Force"
+    },
+    {
+      "regra": "usuario_inexistente",
+      "severidade": "media",
+      "ip": "203.0.113.10",
+      "detalhe": "4 tentativas com usuário que não existe",
+      "mitre": "T1110.001 - Password Guessing"
+    },
+    {
+      "regra": "muitos_usuarios",
+      "severidade": "media",
+      "ip": "203.0.113.10",
+      "detalhe": "testou 9 usuários diferentes: admin, backup, ftp, oracle, postgres, root, suporte, teste, ubuntu",
+      "mitre": "T1110.003 - Password Spraying"
+    }
+  ]
+}
